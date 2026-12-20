@@ -216,7 +216,7 @@ http://101.35.240.114:88/live.php?id=江苏卫视4K
 #EXTVLCOPT:http-user-agent=aliplayer
 http://101.35.240.114:88/live.php?id=浙江卫视4K
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视" group-title="4K8K频道",湖南卫视4K
-#EXTVLCOPT:http-user-agent=aliplayer
+#EXTVLCOPT:http-user-agent=iPhone
 http://101.35.240.114:88/live.php?id=湖南卫视4K
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视" group-title="4K8K频道",山东卫视4K
 #EXTVLCOPT:http-user-agent=aliplayer

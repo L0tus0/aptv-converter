@@ -146,7 +146,7 @@ http://101.35.240.114:88/live.php?id=江苏卫视4K|User-Agent=aliplayer&Referer
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视" group-title="4K8K频道",浙江卫视4K
 http://101.35.240.114:88/live.php?id=浙江卫视4K|User-Agent=aliplayer
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视" group-title="4K8K频道",湖南卫视4K
-http://101.35.240.114:88/live.php?id=湖南卫视4K|User-Agent=aliplayer
+http://101.35.240.114:88/live.php?id=湖南卫视4K|User-Agent=iPhone
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视" group-title="4K8K频道",山东卫视4K
 http://101.35.240.114:88/live.php?id=山东卫视4K|User-Agent=aliplayer
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视" group-title="4K8K频道",东方卫视4K
